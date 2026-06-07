@@ -1,0 +1,223 @@
+html, body {
+    background-color: black;
+}
+
+hr {
+  border: 0.25px solid black; /* Adjust thickness and color as needed */
+}
+
+h1 {
+    font-family: 'trajan_pro', sans-serif;
+    font-size: 24px !important;
+    color: rgb(255, 36, 0);
+    font-style: italic;
+    font-weight: bold;
+}
+
+h2 {
+    font-family: 'trajan_pro';
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.trajan_pro, .btn {
+  font-family: 'trajan_pro';
+  font-size: 16px;
+  line-height: 2;
+}
+
+.btn {
+  background-color: rgb(255, 36, 0);
+  font-weight: bold;
+  border-color: rgb(255, 36, 0);
+}
+
+.btn:hover, .btn:focus {
+  background-color: white !important;
+  color: rgb(255, 36, 0) !important;
+  border-color: rgb(255, 36, 0) !important;
+  border-width: 2px !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+video {
+  background-color: black;
+}
+
+input {
+    border: 1.5px solid #333;
+}
+
+.cipher {
+  font-family: 'Isaac';
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.norse {
+    font-family: 'norse';
+    font-size: 18px;
+}
+
+.symbols {
+    font-family: 'symbols', sans-serif;
+    font-size: 18px;
+}
+
+.hide {
+  display: none !important;
+}
+
+.bold {
+  font-weight: 900 !important;
+  font-style: italic;
+  text-decoration: underline;
+  font-size: 18px;
+}
+
+.bg_img {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: auto;
+  width: 100vw;
+  min-height: 700px;
+
+}
+
+#session1_bg {
+  background-image: url('./resources/css/assets/session_1/poster.png');
+}
+
+#session2_bg {
+  background-image: url('./resources/css/assets/session_2/poster.png');
+}
+
+#session3_bg {
+  background-image: url('./resources/css/assets/session_3/poster.png');
+}
+
+#session4_bg {
+  background-image: url('./resources/css/assets/session_4/poster.png');
+}
+
+#session5_bg {
+  background-image: url('./resources/css/assets/session_5/poster.png');
+}
+
+#session6_bg {
+  background-image: url('./resources/css/assets/session_6/poster.png');
+}
+
+#session7_bg {
+  background-image: url('./resources/css/assets/session_7/poster.png');
+}
+
+#session8_bg {
+  background-image: url('./resources/css/assets/session_8/poster.png');
+}
+
+#session9_bg {
+  background-image: url('./resources/css/assets/session_9/poster.png');
+}
+
+#session10_bg {
+  background-image: url('./resources/css/assets/session_10/poster.png');
+}
+
+#session11_bg {
+  background-image: url('./resources/css/assets/session_11/poster.png');
+}
+
+#session12_bg {
+  background-image: url('./resources/css/assets/session_12/poster.png');
+}
+
+#session13_bg {
+  background-image: url('./resources/css/assets/session_13/poster.png');
+}
+
+#session14_bg {
+  background-image: url('./resources/css/assets/session_14/poster.png');
+}
+
+#session15_bg {
+  background-image: url('./resources/css/assets/session_15/poster.png');
+}
+
+#session16_bg {
+  background-image: url('./resources/css/assets/session_16/poster.png');
+}
+
+
+
+
+
+.modal-fullscreen {
+  max-width: 100%;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.modal-fullscreen .modal-content {
+  height: 100vh;
+  border-radius: 0;
+}
+
+.modal-fullscreen .modal-body {
+  overflow-y: auto;
+}
+
+.alert {
+  background-color: #15181d;
+  border-color: #444;
+  color: #e6e6e6;
+  font-family: 'trajan_pro', sans-serif;
+  letter-spacing: 0.05em;
+}
+
+
+
+@font-face {
+  font-family: 'Isaac';
+  src: url('./resources/css/fonts/Isaac.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'trajan_pro';
+  src: url('./resources/css/fonts/TrajanPro-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'minecraft';
+  src: url('./resources/css/fonts/VT323-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'antone';
+  src: url('./resources/css/fonts/antone.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'norse';
+  src: url('./resources/css/fonts/VidNorse.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'symbols';
+  src: url('./resources/css/fonts/asym.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
